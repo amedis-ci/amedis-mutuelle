@@ -1,0 +1,61 @@
+plugins {
+    id 'com.android.application'
+}
+
+// AMEDIS Mutuelle : application des adhérents (Espace adhérent).
+// Renseignés automatiquement par GitHub au moment de la fabrication
+def versionAppli = System.getenv('APP_VERSION') ?: '1.0.0'
+def numeroFabrication = (System.getenv('GITHUB_RUN_NUMBER') ?: '1') as Integer
+def cleSignature = System.getenv('KEYSTORE_FILE')
+
+android {
+    namespace 'ci.amedis.mutuelle'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'ci.amedis.mutuelle.membres'
+        minSdk 24
+        targetSdk 34
+        versionCode numeroFabrication
+        versionName versionAppli
+    }
+
+    buildFeatures { buildConfig true }
+
+    signingConfigs {
+        release {
+            if (cleSignature) {
+                storeFile file(cleSignature)
+                storePassword System.getenv('KEYSTORE_PASSWORD')
+                keyAlias 'amedis'
+                keyPassword System.getenv('KEYSTORE_PASSWORD')
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig cleSignature ? signingConfigs.release : signingConfigs.debug
+        }
+    }
+
+    androidResources {
+        noCompress 'html', 'js', 'css'
+    }
+
+    lint {
+        checkReleaseBuilds false
+        abortOnError false
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    // FileProvider : photo prise avec l'appareil photo pour un justificatif
+    implementation 'androidx.core:core:1.12.0'
+}

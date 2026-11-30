@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="fr"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="theme-color" content="#0d2b2a"><meta name="apple-mobile-web-app-capable" content="yes">
+<title>Espace adhérent — AMEDIS Mutuelle</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<style>
+:root{--pri:#0f6b5f;--pri2:#0b4f47;--acc:#c8962c;--ink:#13302e;--mut:#5d7472;--line:#dde8e6;--bg:#eef3f2;--ok:#1d8a4e;--warn:#c27c0e;--bad:#c0392b}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;font-family:"Segoe UI",Roboto,system-ui,Arial,sans-serif;background:var(--bg);color:var(--ink);font-size:15px}
+.hide{display:none!important}
+.top{background:linear-gradient(135deg,#0f6b5f,#0a3d37);color:#fff;padding:16px 18px 54px;position:relative}
+.top .r{display:flex;align-items:center;gap:10px}
+.logo{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,#c8962c,#e9c46a);display:grid;place-items:center;font-weight:900;color:#0d2b2a;font-size:14px;flex:none}
+.top h1{font-size:16px;margin:0;font-weight:700}.top small{opacity:.75;font-size:12px}
+.top .out{margin-left:auto;background:rgba(255,255,255,.15);border:0;color:#fff;border-radius:8px;padding:7px 10px;font-size:12px}
+main{position:relative;z-index:1;padding:0 14px 90px;margin-top:-40px;max-width:640px;margin-left:auto;margin-right:auto}
+.card{background:#fff;border-radius:16px;padding:16px;margin-bottom:12px;box-shadow:0 2px 10px rgba(13,43,42,.07)}
+.card h2{font-size:15px;margin:0 0 10px;color:var(--pri2)}
+.hero{text-align:center;padding:20px 16px}.hero .st{font-size:13px;font-weight:700;padding:5px 12px;border-radius:20px;display:inline-block}
+.hero .v{font-size:28px;font-weight:800;margin:8px 0 2px}
+.ok{background:#e3f4ea;color:var(--ok)}.warn{background:#fbefd9;color:var(--warn)}.bad{background:#fbe4e1;color:var(--bad)}.mutb{background:#eef3f2;color:var(--mut)}
+.kp{display:grid;grid-template-columns:1fr 1fr;gap:10px}.kp div{background:var(--bg);border-radius:12px;padding:10px}.kp b{display:block;font-size:17px}.kp small{color:var(--mut);font-size:11px;text-transform:uppercase;letter-spacing:.04em}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}.grid span{text-align:center;font-size:12px;padding:8px 0;border-radius:8px;font-weight:600}
+.row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);gap:10px}.row:last-child{border:0}
+.row .l small{display:block;color:var(--mut);font-size:12px}.row .m{font-weight:700;white-space:nowrap;text-align:right}
+.badge{font-size:11px;font-weight:700;padding:2px 8px;border-radius:12px;display:inline-block;margin-top:3px}
+label{display:block;font-size:12px;font-weight:700;color:var(--mut);margin:12px 0 5px;text-transform:uppercase;letter-spacing:.03em}
+input,select,textarea{width:100%;font:inherit;padding:12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--pri)}
+.btn{display:block;width:100%;border:0;border-radius:12px;padding:14px;font:inherit;font-weight:700;background:var(--pri);color:#fff;margin-top:16px;cursor:pointer}
+.btn.l{background:#eef3f2;color:var(--ink)}.btn.a{background:var(--acc)}
+.nav{position:fixed;bottom:0;left:0;right:0;background:#fff;display:flex;border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom));z-index:5}
+.nav a{flex:1;text-align:center;font-size:10.5px;color:var(--mut);text-decoration:none;padding:4px 0;cursor:pointer}.nav a i{display:block;font-style:normal;font-size:21px}.nav a.on{color:var(--pri);font-weight:700}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tile{background:#fff;border-radius:14px;padding:14px;box-shadow:0 2px 10px rgba(13,43,42,.07);cursor:pointer;font-weight:600;font-size:14px}.tile i{font-style:normal;font-size:24px;display:block;margin-bottom:6px}
+.msg{padding:11px 13px;border-radius:12px;font-size:13px;margin:10px 0}.msg.e{background:#fbe4e1;color:var(--bad)}.msg.i{background:#e7f0fa;color:#2a6fb0}
+.foot{text-align:center;color:var(--mut);font-size:11px;margin:16px 0}
+.login{max-width:420px;margin:0 auto;padding:30px 20px}
+.login .logo{width:72px;height:72px;font-size:26px;border-radius:20px;margin:10px auto 14px}
+.ph{max-width:100%;border-radius:10px;margin-top:8px}
+.spin{display:inline-block;width:18px;height:18px;border:3px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;animation:s 1s linear infinite;vertical-align:middle}@keyframes s{to{transform:rotate(360deg)}}
+.yr{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.yr button{border:0;background:var(--bg);border-radius:8px;padding:6px 12px;font-size:16px}
+</style></head><body>
+
+<div id="vLogin" class="login hide">
+  <div style="text-align:center"><div class="logo">AM</div><h2 style="margin:0" id="lgMut">Espace adhérent</h2><p style="color:var(--mut);margin:6px 0 0">Consultez votre situation à la mutuelle</p></div>
+  <div class="card" style="margin-top:22px">
+    <label>Matricule</label><input id="lMat" autocomplete="username" autocapitalize="characters">
+    <label>Code personnel (6 chiffres)</label><input id="lPin" type="password" inputmode="numeric" maxlength="6" autocomplete="current-password">
+    <div id="lErr"></div><button class="btn" id="lBtn" onclick="login()">Se connecter</button>
+  </div>
+  <p class="foot">Votre code vous est remis par le trésorier de votre mutuelle.<br>AMEDIS Mutuelle — conçu par M. KAMAGATE, CIO Bouaké 2</p>
+</div>
+
+<div id="vSetup" class="login hide">
+  <div style="text-align:center"><div class="logo">AM</div><h2 style="margin:0">AMEDIS Mutuelle</h2><p style="color:var(--mut)">Espace adhérent</p></div>
+  <div class="card"><p>Pour commencer, ouvrez le <b>lien d'invitation</b> envoyé par votre mutuelle (WhatsApp, SMS) ou scannez le code QR de votre fiche d'accès.</p>
+  <label>Ou collez ici l'adresse fournie par la mutuelle</label><input id="sUrl" placeholder="https://script.google.com/macros/s/…/exec"><button class="btn" onclick="setEndpoint($('#sUrl').value.trim())">Valider</button><div id="sErr"></div></div>
+</div>
+
+<div id="vApp" class="hide">
+  <div class="top"><div class="r"><div class="logo">AM</div><div><h1 id="tMut">Mutuelle</h1><small id="tWho"></small></div><button class="out" onclick="logout()">Quitter</button></div></div>
+  <main id="page"></main>
+  <nav class="nav"><a data-p="home" onclick="go('home')"><i>🏠</i>Accueil</a><a data-p="cot" onclick="go('cot')"><i>💰</i>Cotisations</a><a data-p="aides" onclick="go('aides')"><i>🤝</i>Aides</a><a data-p="dem" onclick="go('dem')"><i>📨</i>Demandes</a><a data-p="plus" onclick="go('plus')"><i>☰</i>Plus</a></nav>
+</div>
+
+<script>
+var MODE = 'pwa'; // 'gas' (servi par Apps Script) ou 'pwa' (application installée)
+var $ = function (s) { return document.querySelector(s); };
+var S = { token: null, data: null, mut: null, publie: null, y: new Date().getFullYear() };
+function esc(v) { return String(v == null ? '' : v).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+function nf(v) { return Math.round(Number(v) || 0).toLocaleString('fr-FR').replace(/ | /g, ' '); }
+function money(v) { return nf(v) + ' ' + ((S.mut && S.mut.devise) || 'FCFA'); }
+function fd(iso) { if (!iso) return ''; var p = String(iso).slice(0, 10).split('-'); return p.length === 3 ? p[2] + '/' + p[1] + '/' + p[0] : iso; }
+function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { return null; } }
+
+/* ------------------------------ API ------------------------------ */
+function api(req) {
+  if (MODE === 'gas') return new Promise(function (res) { google.script.run.withSuccessHandler(res).withFailureHandler(function () { res({ ok: false, err: 'Connexion impossible. Vérifiez internet.' }); }).api(req); });
+  var ep = store('amgm_ep'); if (!ep) return Promise.resolve({ ok: false, err: 'Mutuelle non configurée.' });
+  return fetch(ep, { method: 'POST', body: JSON.stringify(req), redirect: 'follow' }).then(function (r) { return r.json(); }).catch(function () { return { ok: false, err: 'Connexion impossible. Vérifiez internet.', offline: true }; });
+}
+function setEndpoint(u) {
+  if (!/^https:\/\/script\.google(usercontent)?\.com\/.+/.test(u) && !/^http:\/\/localhost/.test(u)) { $('#sErr').innerHTML = '<div class="msg e">Adresse non reconnue.</div>'; return; }
+  store('amgm_ep', u); start();
+}
+
+/* ---------------------------- CONNEXION --------------------------- */
+function show(v) { ['vLogin', 'vSetup', 'vApp'].forEach(function (x) { $('#' + x).classList.toggle('hide', x !== v); }); }
+function start() {
+  var q = new URLSearchParams(location.search), m = q.get('m');
+  if (m && MODE === 'pwa') { try { var u = atob(m.replace(/-/g, '+').replace(/_/g, '/')); store('amgm_ep', u); history.replaceState(null, '', location.pathname); } catch (e) { } }
+  if (q.get('mat')) $('#lMat').value = q.get('mat');
+  if (MODE === 'gas' && window.google && google.script && google.script.url) google.script.url.getLocation(function (l) { if (l.parameter && l.parameter.mat && !$('#lMat').value) $('#lMat').value = l.parameter.mat; });
+  if (MODE === 'pwa' && !store('amgm_ep')) return show('vSetup');
+  var c = store('amgm_cache'); if (c) { try { var o = JSON.parse(c); $('#lgMut').textContent = (o.mut && (o.mut.sigle || o.mut.nom)) || 'Espace adhérent'; if (!$('#lMat').value) $('#lMat').value = o.data && o.data.id ? o.data.id.mat : ''; } catch (e) { } }
+  show('vLogin');
+}
+function login() {
+  var mat = $('#lMat').value.trim(), pin = $('#lPin').value.trim();
+  if (!mat || !/^\d{6}$/.test(pin)) { $('#lErr').innerHTML = '<div class="msg e">Saisissez votre matricule et votre code à 6 chiffres.</div>'; return; }
+  $('#lBtn').innerHTML = '<span class="spin"></span>';
+  api({ action: 'login', matricule: mat, pin: pin }).then(function (r) {
+    $('#lBtn').textContent = 'Se connecter';
+    if (!r.ok) {
+      var c = store('amgm_cache');
+      if (r.offline && c) { var o = JSON.parse(c); if (o.data && o.data.id && o.data.id.mat.toUpperCase() === mat.toUpperCase() && o.pinCheck === hashLite(mat + pin)) { S.data = o.data; S.mut = o.mut; S.publie = o.publie; S.offline = true; return enter(); } }
+      $('#lErr').innerHTML = '<div class="msg e">' + esc(r.err) + '</div>'; return;
+    }
+    S.token = r.token; S.data = r.data; S.mut = r.mutuelle; S.publie = r.publie; S.offline = false; $('#lPin').value = '';
+    store('amgm_cache', JSON.stringify({ data: r.data, mut: r.mutuelle, publie: r.publie, pinCheck: hashLite(mat + pin) }));
+    enter(); if (r.codeInitial) setTimeout(function () { go('code', true); }, 300);
+  });
+}
+function hashLite(s) { var h = 5381; for (var i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) | 0; return String(h); }
+function enter() { var d = S.data || {}, id = d.id || {}; $('#tMut').textContent = (S.mut && (S.mut.sigle || S.mut.nom)) || 'Ma mutuelle'; $('#tWho').textContent = (id.civ ? id.civ + ' ' : '') + (id.nom || '') + ' ' + (id.prenoms || ''); show('vApp'); go('home'); armIdle(); }
+function logout() { if (S.token) api({ action: 'logout', token: S.token }); S.token = null; S.data = null; show('vLogin'); }
+var IDLE; function armIdle() { clearTimeout(IDLE); IDLE = setTimeout(function () { if (S.data) { logout(); $('#lErr').innerHTML = '<div class="msg i">Session fermée après 10 minutes d\'inactivité.</div>'; } }, 600000); }
+['click', 'touchstart', 'keydown'].forEach(function (e) { document.addEventListener(e, function () { if (S.data) armIdle(); }, { passive: true }); });
+function needOnline() { if (S.offline || !S.token) { alert('Cette action nécessite une connexion internet. Reconnectez-vous lorsque vous êtes en ligne.'); return false; } return true; }
+
+/* ------------------------------ PAGES ----------------------------- */
+var CUR = 'home';
+function go(p, keep) {
+  CUR = p; document.querySelectorAll('.nav a').forEach(function (a) { a.classList.toggle('on', a.dataset.p === p || (p === 'code' && a.dataset.p === 'plus') || (['recus', 'prets', 'appels', 'decl', 'pay'].indexOf(p) >= 0 && a.dataset.p === (p === 'recus' ? 'cot' : p === 'decl' || p === 'pay' ? 'dem' : 'plus'))); });
+  window.scrollTo(0, 0); P[p]();
+}
+var stCls = function (s) { return { 'Soldé': 'ok', 'Payée': 'ok', 'Validée': 'ok', 'À jour': 'ok', 'Partiel': 'warn', 'En cours': 'warn', 'Nouvelle': 'warn', 'Partielle': 'warn', 'En attente': 'warn', 'En retard': 'bad', 'Impayée': 'bad', 'Refusée': 'bad', 'Annulé': 'mutb', 'Clôturé': 'mutb', 'À venir': 'mutb' }[s] || 'mutb'; };
+var badge = function (s) { return '<span class="badge ' + stCls(s) + '">' + esc(s) + '</span>'; };
+var P = {};
+P.home = function () {
+  var d = S.data || {}, s = d.sit || {}, M = (S.mut && S.mut.modules) || {};
+  var h = '<div class="card hero">' + (s.aJour ? '<span class="st ok">✔ À jour de vos cotisations</span>' : '<span class="st bad">⚠ ' + s.nbRetard + ' période(s) impayée(s)</span>') +
+    '<div class="v">' + (s.aJour ? money(s.totalPaye) : money(s.montantRetard)) + '</div><div style="color:var(--mut);font-size:13px">' + (s.aJour ? 'Total cotisé depuis votre adhésion' : 'Montant à régulariser') + '</div></div>';
+  h += '<div class="card"><div class="kp"><div><small>Cotisation</small><b>' + money(s.tarif) + '</b><small>' + esc(s.per || '') + '</small></div><div><small>Total cotisé</small><b>' + money(s.totalPaye) + '</b></div>' +
+    '<div><small>Aides reçues</small><b>' + money((d.evts || []).reduce(function (a, e) { return a + Number(e.v || 0); }, 0)) + '</b></div><div><small>Membre depuis</small><b>' + fd((d.id || {}).depuis) + '</b></div></div></div>';
+  var ap = (d.appels || []).filter(function (a) { return a.st === 'En cours' && a.paye < a.mt; });
+  if (ap.length) h += '<div class="card"><h2>📣 Appel de fonds en cours</h2>' + ap.map(function (a) { return '<div class="row"><div class="l">' + esc(a.lib) + '<small>Avant le ' + fd(a.ech) + '</small></div><div class="m">' + money(a.mt - a.paye) + '</div></div>'; }).join('') + '</div>';
+  var pr = (d.prets || []).filter(function (p) { return p.reste > 0; });
+  if (pr.length && M.prets !== false) h += '<div class="card"><h2>💳 Prêt en cours</h2>' + pr.map(function (p) { return '<div class="row"><div class="l">' + esc(p.c) + ' — ' + money(p.mt) + '<small>' + (p.next ? 'Prochaine échéance : ' + money(p.next.m) + ' le ' + fd(p.next.d) : '') + '</small></div><div class="m">Reste ' + money(p.reste) + '<br>' + badge(p.st) + '</div></div>'; }).join('') + '</div>';
+  h += '<div class="tiles"><div class="tile" onclick="go(\'decl\')"><i>📌</i>Déclarer un événement</div><div class="tile" onclick="go(\'pay\')"><i>📲</i>Signaler un paiement</div><div class="tile" onclick="go(\'recus\')"><i>🧾</i>Mes reçus</div><div class="tile" onclick="contact()"><i>💬</i>Contacter le trésorier</div></div>';
+  h += '<p class="foot">' + (S.offline ? '⚠ Mode hors ligne — ' : '') + 'Situation publiée le ' + fd(String(S.publie || '').slice(0, 10)) + '.<br>Les paiements récents apparaissent après la prochaine mise à jour du trésorier.</p>';
+  $('#page').innerHTML = h;
+};
+P.cot = function () {
+  var d = S.data || {}, G = (d.grille || []), ys = G.map(function (g) { return g.y; }); if (ys.indexOf(S.y) < 0) S.y = ys.length ? ys[ys.length - 1] : S.y;
+  var g = G.filter(function (x) { return x.y === S.y; })[0];
+  var col = { paye: ['#e3f4ea', '#1d8a4e'], partiel: ['#fbefd9', '#c27c0e'], du: ['#fbe4e1', '#c0392b'], na: ['#f2f5f4', '#9aaba9'] };
+  var h = '<div class="card"><div class="yr"><button onclick="S.y--;P.cot()" ' + (ys.indexOf(S.y - 1) < 0 ? 'disabled' : '') + '>◀</button><h2 style="margin:0">Cotisations ' + S.y + '</h2><button onclick="S.y++;P.cot()" ' + (ys.indexOf(S.y + 1) < 0 ? 'disabled' : '') + '>▶</button></div>';
+  h += g ? '<div class="grid">' + g.p.map(function (p) { var c = col[p.e] || col.na; return '<span style="background:' + c[0] + ';color:' + c[1] + '" title="' + esc(p.l) + '">' + esc(p.s) + '</span>'; }).join('') + '</div>' : '<p>Aucune donnée.</p>';
+  h += '<p style="font-size:12px;color:var(--mut);margin-top:10px">🟩 payé · 🟧 partiel · 🟥 dû et impayé · ⬜ non exigible</p></div>';
+  var s = d.sit || {}; if (!s.aJour) h += '<div class="card"><h2>⚠ À régulariser</h2><p>' + s.nbRetard + ' période(s) : ' + esc((s.periodes || []).join(', ')) + '</p><p><b>' + money(s.montantRetard) + '</b></p><button class="btn a" onclick="go(\'pay\')">J\'ai payé : signaler mon paiement</button></div>';
+  h += '<div class="card"><h2>🧾 Derniers reçus</h2>' + recusHtml(5) + '<button class="btn l" onclick="go(\'recus\')">Voir tous mes reçus</button></div>';
+  $('#page').innerHTML = h;
+};
+function recusHtml(n) { var R = ((S.data || {}).recus || []).slice(0, n || 99); return R.length ? R.map(function (r) { return '<div class="row"><div class="l"><b>' + esc(r.n) + '</b><small>' + fd(r.d) + ' · ' + esc(r.per) + '</small></div><div class="m">' + (r.ann ? '<s>' + money(r.m) + '</s><br>' + badge('Annulé') : money(r.m)) + '</div></div>'; }).join('') : '<p style="color:var(--mut)">Aucun reçu.</p>'; }
+P.recus = function () { $('#page').innerHTML = '<div class="card"><h2>🧾 Mes reçus</h2>' + recusHtml() + '</div>'; };
+P.aides = function () {
+  var d = S.data || {}, E = d.evts || [];
+  var h = '<div class="card"><h2>🤝 Mes événements et aides</h2>' + (E.length ? E.map(function (e) { return '<div class="row"><div class="l"><b>' + esc(e.t) + '</b><small>' + fd(e.d) + (e.concerne ? ' · ' + esc(e.concerne) : '') + '</small></div><div class="m">' + money(e.v) + ' / ' + money(e.mt) + '<br>' + badge(e.st) + '</div></div>'; }).join('') : '<p style="color:var(--mut)">Aucun événement enregistré.</p>') + '<button class="btn" onclick="go(\'decl\')">📌 Déclarer un événement</button></div>';
+  var T = (S.mut && S.mut.types) || []; if (T.length) h += '<div class="card"><h2>📖 Barème des aides</h2>' + T.map(function (t) { return '<div class="row"><div class="l">' + esc(t.lib) + '</div><div class="m">' + money(t.mt) + '</div></div>'; }).join('') + '<p style="font-size:12px;color:var(--mut)">Délai de carence : ' + esc((S.mut || {}).carence) + ' mois d\'ancienneté.</p></div>';
+  $('#page').innerHTML = h;
+};
+P.prets = function () { var L = (S.data || {}).prets || []; $('#page').innerHTML = '<div class="card"><h2>💳 Mes prêts</h2>' + (L.length ? L.map(function (p) { return '<div class="row"><div class="l"><b>' + esc(p.c) + '</b> du ' + fd(p.d) + '<small>Prêté ' + money(p.mt) + ' · à rembourser ' + money(p.total) + (p.next ? '<br>Prochaine échéance : ' + money(p.next.m) + ' le ' + fd(p.next.d) : '') + '</small></div><div class="m">Reste ' + money(p.reste) + (p.retard ? '<br><span style="color:var(--bad)">Retard ' + money(p.retard) + '</span>' : '') + '<br>' + badge(p.st) + '</div></div>'; }).join('') : '<p style="color:var(--mut)">Aucun prêt.</p>') + '</div>'; };
+P.appels = function () { var L = (S.data || {}).appels || []; $('#page').innerHTML = '<div class="card"><h2>📣 Appels de fonds</h2>' + (L.length ? L.map(function (a) { return '<div class="row"><div class="l"><b>' + esc(a.lib) + '</b><small>' + money(a.mt) + ' par membre · avant le ' + fd(a.ech) + '</small></div><div class="m">' + (a.paye >= a.mt ? badge('Payée') : 'Reste ' + money(a.mt - a.paye)) + '</div></div>'; }).join('') : '<p style="color:var(--mut)">Aucun appel de fonds.</p>') + '</div>'; };
+P.dem = function () {
+  $('#page').innerHTML = '<div class="tiles" style="margin-bottom:12px"><div class="tile" onclick="go(\'decl\')"><i>📌</i>Déclarer un événement</div><div class="tile" onclick="go(\'pay\')"><i>📲</i>Signaler un paiement</div></div><div class="card"><h2>📨 Mes demandes</h2><div id="dl"><p><span class="spin" style="border-color:#ccc;border-top-color:var(--pri)"></span></p></div></div>';
+  if (!S.token) { $('#dl').innerHTML = '<p style="color:var(--mut)">Disponible uniquement en ligne.</p>'; return; }
+  api({ action: 'mesDemandes', token: S.token }).then(function (r) {
+    if (!r.ok) { if (r.session === false) return logout(); $('#dl').innerHTML = '<div class="msg e">' + esc(r.err) + '</div>'; return; }
+    var lib = { evenement: '📌 Événement', paiement: '📲 Paiement', correction: '✏ Correction' };
+    $('#dl').innerHTML = r.demandes.length ? r.demandes.map(function (x) { var dt = x.details || {}; return '<div class="row"><div class="l"><b>' + lib[x.type] + '</b><small>' + fd(x.date) + ' · ' + esc(dt.resume || '') + (x.reponse ? '<br>Réponse : ' + esc(x.reponse) : '') + '</small></div><div class="m">' + badge(x.statut === 'Nouvelle' ? 'En attente' : x.statut) + '</div></div>'; }).join('') : '<p style="color:var(--mut)">Aucune demande envoyée.</p>';
+  });
+};
+var PHOTO = '';
+P.decl = function () {
+  var T = (S.mut && S.mut.types) || [], A = ((S.data || {}).ayants || []), id = (S.data || {}).id || {};
+  PHOTO = '';
+  $('#page').innerHTML = '<div class="card"><h2>📌 Déclarer un événement</h2><p style="font-size:13px;color:var(--mut)">Votre déclaration est transmise au bureau, qui la vérifiera avant d\'accorder l\'aide prévue.</p>' +
+    '<label>Type d\'événement</label><select id="dT"><option value="">— Choisir le type d\'événement —</option>' + T.map(function (t) { return '<option value="' + esc(t.id) + '">' + esc(t.lib) + ' — ' + money(t.mt) + '</option>'; }).join('') + '</select>' +
+    '<label>Date de l\'événement</label><input type="date" id="dD" value="' + new Date().toISOString().slice(0, 10) + '">' +
+    '<label>Personne concernée</label><select id="dC"><option>' + esc((id.nom || '') + ' ' + (id.prenoms || '')) + ' (moi-même)</option>' + A.map(function (y) { return '<option>' + esc(y.nom) + ' (' + esc(y.lien) + ')</option>'; }).join('') + '<option>Autre (préciser)</option></select>' +
+    '<label>Précisions</label><textarea id="dO" rows="3" placeholder="Lieu, circonstances, coordonnées utiles…"></textarea>' +
+    '<label>Justificatif (photo)</label><input type="file" id="dP" accept="image/*" capture="environment" onchange="photo(this)"><img id="dImg" class="ph hide">' +
+    '<div id="dE"></div><button class="btn" id="dB" onclick="envoyerDecl()">Envoyer la déclaration</button></div>';
+};
+function photo(inp) {
+  var f = inp.files[0]; if (!f) return; var r = new FileReader();
+  r.onload = function () { var im = new Image(); im.onload = function () { var s = Math.min(1, 1400 / Math.max(im.width, im.height)), c = document.createElement('canvas'); c.width = im.width * s; c.height = im.height * s; c.getContext('2d').drawImage(im, 0, 0, c.width, c.height); PHOTO = c.toDataURL('image/jpeg', 0.72); $('#dImg').src = PHOTO; $('#dImg').classList.remove('hide'); }; im.src = r.result; };
+  r.readAsDataURL(f);
+}
+function envoyerDecl() {
+  if (!needOnline()) return; if (!$('#dT').value) { $('#dE').innerHTML = '<div class="msg e">Choisissez le type d\'événement.</div>'; return; } var T = (S.mut.types || []).filter(function (t) { return t.id === $('#dT').value; })[0] || {};
+  var det = { typeId: $('#dT').value, typeLib: T.lib, date: $('#dD').value, concerne: $('#dC').value, precisions: $('#dO').value, resume: (T.lib || '') + ' du ' + fd($('#dD').value) };
+  envoi({ action: 'demande', token: S.token, type: 'evenement', details: det, photo: PHOTO }, '#dB', '#dE');
+}
+P.pay = function () {
+  var s = (S.data || {}).sit || {}, M = (S.mut && S.mut.modes) || ['Mobile Money', 'Virement', 'Espèces'];
+  $('#page').innerHTML = '<div class="card"><h2>📲 Signaler un paiement</h2><p style="font-size:13px;color:var(--mut)">Vous avez payé par Mobile Money ou virement ? Signalez-le : le trésorier le vérifiera puis l\'enregistrera. Votre reçu apparaîtra ensuite ici.</p>' +
+    '<label>Objet</label><select id="pO"><option>Cotisation</option><option>Appel de fonds</option><option>Remboursement de prêt</option><option>Autre</option></select>' +
+    '<label>Montant</label><input type="number" id="pM" inputmode="numeric" value="' + (s.montantRetard || '') + '">' +
+    '<label>Date du paiement</label><input type="date" id="pD" value="' + new Date().toISOString().slice(0, 10) + '">' +
+    '<label>Moyen de paiement</label><select id="pW">' + M.map(function (m) { return '<option>' + esc(m) + '</option>'; }).join('') + '</select>' +
+    '<label>Référence de la transaction</label><input id="pR" placeholder="Ex. : identifiant du message Mobile Money">' +
+    '<label>Périodes ou précisions</label><input id="pP" value="' + esc((s.periodes || []).join(', ')) + '">' +
+    '<label>Capture du reçu (facultatif)</label><input type="file" accept="image/*" onchange="photo(this)"><img id="dImg" class="ph hide">' +
+    '<div id="pE"></div><button class="btn" id="pB" onclick="envoyerPay()">Envoyer</button></div>'; PHOTO = '';
+};
+function envoyerPay() {
+  if (!needOnline()) return; var m = Number($('#pM').value); if (!(m > 0)) { $('#pE').innerHTML = '<div class="msg e">Indiquez le montant payé.</div>'; return; }
+  var det = { objet: $('#pO').value, montant: m, date: $('#pD').value, moyen: $('#pW').value, reference: $('#pR').value, periodes: $('#pP').value, resume: $('#pO').value + ' — ' + money(m) + ' (' + $('#pW').value + ')' };
+  envoi({ action: 'demande', token: S.token, type: 'paiement', details: det, photo: PHOTO }, '#pB', '#pE');
+}
+function envoi(req, b, e) {
+  $(b).innerHTML = '<span class="spin"></span>'; $(b).disabled = true;
+  api(req).then(function (r) { $(b).disabled = false; $(b).textContent = 'Envoyer'; if (!r.ok) { if (r.session === false) return logout(); $(e).innerHTML = '<div class="msg e">' + esc(r.err) + '</div>'; return; } PHOTO = ''; go('dem'); setTimeout(function () { alert('✔ Demande envoyée au bureau. Vous serez informé de la suite dans « Mes demandes ».'); }, 100); });
+}
+P.plus = function () {
+  var M = (S.mut && S.mut.modules) || {}, d = S.data || {}, id = d.id || {};
+  $('#page').innerHTML = '<div class="card"><h2>👤 Mon profil</h2><div class="row"><div class="l">Matricule</div><div class="m">' + esc(id.mat) + '</div></div><div class="row"><div class="l">Service</div><div class="m">' + esc(id.service || '—') + '</div></div><div class="row"><div class="l">Statut</div><div class="m">' + esc(id.statut) + '</div></div>' +
+    ((d.ayants || []).length ? '<div class="row"><div class="l">Ayants droit<small>' + d.ayants.map(function (y) { return esc(y.nom) + ' (' + esc(y.lien) + ')'; }).join('<br>') + '</small></div></div>' : '') + '</div>' +
+    '<div class="tiles">' + (M.prets !== false ? '<div class="tile" onclick="go(\'prets\')"><i>💳</i>Mes prêts</div>' : '') + (M.appels !== false ? '<div class="tile" onclick="go(\'appels\')"><i>📣</i>Appels de fonds</div>' : '') + '<div class="tile" onclick="go(\'recus\')"><i>🧾</i>Mes reçus</div><div class="tile" onclick="go(\'code\')"><i>🔑</i>Changer mon code</div><div class="tile" onclick="contact()"><i>💬</i>Contacter le trésorier</div><div class="tile" onclick="logout()"><i>🚪</i>Se déconnecter</div></div>' +
+    '<p class="foot">' + esc((S.mut || {}).nom || '') + '<br>Vos données sont gérées par votre mutuelle et ne sont visibles que par vous.<br>AMEDIS Mutuelle — conçu par M. KAMAGATE, CIO Bouaké 2</p>';
+};
+P.code = function () {
+  $('#page').innerHTML = '<div class="card"><h2>🔑 Choisir mon code personnel</h2><p style="font-size:13px;color:var(--mut)">Remplacez le code remis par le trésorier par un code que vous seul connaissez (6 chiffres).</p>' +
+    '<label>Code actuel</label><input type="password" inputmode="numeric" maxlength="6" id="c0"><label>Nouveau code</label><input type="password" inputmode="numeric" maxlength="6" id="c1"><label>Confirmer</label><input type="password" inputmode="numeric" maxlength="6" id="c2"><div id="cE"></div><button class="btn" id="cB" onclick="changerCode()">Enregistrer</button></div>';
+};
+function changerCode() {
+  if (!needOnline()) return; if ($('#c1').value !== $('#c2').value) { $('#cE').innerHTML = '<div class="msg e">Les deux saisies sont différentes.</div>'; return; }
+  api({ action: 'changerCode', token: S.token, ancien: $('#c0').value, nouveau: $('#c1').value }).then(function (r) { if (!r.ok) { $('#cE').innerHTML = '<div class="msg e">' + esc(r.err) + '</div>'; return; } var c = store('amgm_cache'); if (c) { var o = JSON.parse(c); o.pinCheck = hashLite(S.data.id.mat + $('#c1').value); store('amgm_cache', JSON.stringify(o)); } alert('✔ Code modifié. Utilisez-le à votre prochaine connexion.'); go('home'); });
+}
+function contact() { var t = String((S.mut || {}).contact || '').replace(/[^\d+]/g, ''); if (!t) return alert('Le numéro du trésorier n\'est pas renseigné.'); if (t[0] === '+') t = t.slice(1); else if (t.length <= 10) t = ((S.mut || {}).indicatif || '225') + t; window.open('https://wa.me/' + t + '?text=' + encodeURIComponent('Bonjour, je suis ' + ((S.data || {}).id || {}).nom + ' ' + ((S.data || {}).id || {}).prenoms + ' (matricule ' + ((S.data || {}).id || {}).mat + ').'), '_blank'); }
+start();
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function () {});
+</script></body></html>
